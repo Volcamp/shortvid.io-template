@@ -1,0 +1,19 @@
+{
+  "name": "tmp-shortvideo",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion preview index.jsx"
+  },
+  "dependencies": {
+    "@iconify/react": "^6.0.2",
+    "shortvid.io": "github:lyonjs/shortvid.io#f80572fd858ef5fafd946791ab912b738e12b9ad"
+  },
+  "overrides": {
+    "zod": "^4.3.6"
+  }
+}
