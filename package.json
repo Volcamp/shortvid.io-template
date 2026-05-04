@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@iconify/react": "^6.0.2",
+    "react-jsx-runtime": "^1.0.0-alpha.1",
     "shortvid.io": "github:lyonjs/shortvid.io#f80572fd858ef5fafd946791ab912b738e12b9ad"
   },
   "overrides": {
