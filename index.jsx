@@ -4,18 +4,12 @@
 // import {Fragment} from 'react';
 import {registerRoot} from 'remotion';
 
-import {EventComposition} from 'shortvid.io/remotion/compositions/templates/events/Event.composition';
-import {SponsorsComposition} from 'shortvid.io/remotion/compositions/templates/sponsors/Sponsors.composition';
-import {StreamingComposition} from 'shortvid.io/remotion/compositions/templates/streamings/Streaming.composition';
-import {TalkComposition} from 'shortvid.io/remotion/compositions/templates/talks/Talk.composition';
+import {SponsorComposition} from './templates/sponsors/Sponsors.composition'
 
 const RemotionRoot = () => {
 	return (
 		<>
-			<TalkComposition />
-			<EventComposition />
-			<StreamingComposition />
-			<SponsorsComposition />
+			<SponsorComposition />
 		</>
 	);
 };
